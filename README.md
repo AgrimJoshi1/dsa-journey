@@ -11,10 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0264-ugly-number-ii](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0264-ugly-number-ii) |
+| [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -69,4 +73,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
