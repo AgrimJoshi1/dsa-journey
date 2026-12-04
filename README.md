@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
+| [1518-water-bottles](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1518-water-bottles) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -74,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1025-divisor-game) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/AgrimJoshi1/dsa-journey/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
