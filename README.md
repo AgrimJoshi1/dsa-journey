@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0264-ugly-number-ii) |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -48,4 +49,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0020-valid-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AgrimJoshi1/dsa-journey/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
